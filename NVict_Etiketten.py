@@ -4,7 +4,7 @@ NVict Etiketten Maker - Professional Edition
 Ontwikkeld door NVict Service
 
 Website: www.nvict.nl
-Versie: 4.3.1
+Versie: 4.3.2
 """
 
 import sys
@@ -31,7 +31,7 @@ import platform
 from datetime import datetime
 
 # Applicatie versie
-APP_VERSION = "4.3.1"
+APP_VERSION = "4.3.2"
 UPDATE_CHECK_URL = "https://www.nvict.nl/software/updates/etiketten_version.json"
 UPDATE_CHECK_URL_FALLBACK = "https://www.nvict.nl/software/updates/etiketten_version.php"
 

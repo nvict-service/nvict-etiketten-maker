@@ -1,5 +1,6 @@
-Versie 4.3.1
+Versie 4.3.2
 
+• 4.3.2: nieuw pictogram voor het programma en de snelkoppelingen
 • 4.3.1: de tekening van het vel bij een eigen formaat heeft nu de juiste
   verhouding (het rechterpaneel werd door het formulier afgesneden)
 
